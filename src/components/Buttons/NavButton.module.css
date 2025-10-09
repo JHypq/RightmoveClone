@@ -1,0 +1,50 @@
+.navitem {
+  position: relative;
+  font-weight: 500;
+  line-height: 50px;
+  padding: 0 12px;
+  color: #000433;
+  margin-right: 20px;
+}
+
+.navitem:hover {
+  background-color: #F2F3F4;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.navitem:hover::before {
+  content: "";
+  position: absolute;
+  top: 100%;
+  left: 50%;
+  transform: translateX(-50%);
+  border-left: 8px solid transparent;
+  border-right: 8px solid transparent;
+  border-bottom: 8px solid #D5D5D5;
+}
+
+.navitem:hover::after {
+  content: "";
+  position: absolute;
+  top: calc(100% + 1px);
+  left: 50%;
+  transform: translateX(-50%);
+  border-left: 7px solid transparent;
+  border-right: 7px solid transparent;
+  border-bottom: 7px solid #F2F3F4;
+}
+
+.navitem.last {
+  margin-right: 35px;
+}
+
+.navitemLink {
+  position: relative;
+  cursor: pointer;
+  border-bottom: 2px solid transparent;
+}
+
+.navitem:hover .navitemLink {
+  border-bottom-color: #000433;
+}

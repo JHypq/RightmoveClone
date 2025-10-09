@@ -41,12 +41,42 @@ h1, h2, h3, h4, h5, h6 {
   text-wrap: balance;
 }
 
+a {
+  text-decoration: none;
+  color: inherit;
+  cursor: auto;
+}
+
+button {
+  background-color: inherit;
+  border: none;
+  padding: 0;
+}
+
 #root, #__next {
   isolation: isolate;
+}
+
+/* ===== FONT ===== */
+
+@font-face {
+  font-family: 'Effra';
+  src: url("/public/fonts/Effra/Effra_WLatn_Rg.woff2") format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Effra';
+  src: url("/public/fonts/Effra/Effra_WLatn_Md.woff2") format('woff2');
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
 }
 
 /* ===== GLOBAL VARIABLES ===== */
 
 :root {
-  --font-sans: 'Barlow', sans-serif;
+  --font-sans: 'Effra', sans-serif;
 }
